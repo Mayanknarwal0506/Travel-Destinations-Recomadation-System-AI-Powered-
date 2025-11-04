@@ -1,0 +1,8 @@
+Flask==3.0.3
+pywebio==1.8.3
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.9.0
+nltk==3.9.1
+scikit-learn==1.5.2
+regex==2024.5.15
